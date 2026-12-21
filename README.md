@@ -1,3 +1,6 @@
+
+<img src="https://raw.githubusercontent.com/sudarshankr32/sudarshankr32/main/intro.gif" alt="Hi there! I'm Sudarshan Kumar" title="Hi there! I'm Sudarshan Kumar"/>
+
 ## Welcome to my GitHub profile! 👋
 
 I'm **Sudarshan Kumar**, a **Full-Stack Developer and UI/UX Designer** with over 10+ years of experience in software development. I'm passionate about programming, exploring new technologies, and continuously learning new skills. I also enjoy sharing my knowledge and helping others learn and grow in the field of technology.
