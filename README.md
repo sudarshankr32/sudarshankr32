@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Welcome to my GitHub profile!
+
+I'm **Sudarshan Kumar**, a **Full-Stack Developer and UI/UX Designer** with over 10 years of experience in software development. I'm passionate about programming, exploring new technologies, and continuously learning new skills. I also enjoy sharing my knowledge and helping others learn and grow in the field of technology.
+
+**My goal is to combine technical expertise, creative thinking, and problem-solving skills to build innovative and impactful digital products.**
