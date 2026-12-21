@@ -22,7 +22,4 @@ I'm **Sudarshan Kumar**, a **Full-Stack Developer and UI/UX Designer** with over
 
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api?username=sudarshankr32&show_icons=true&locale=en" alt="sudarshankr32" /></p><br>
-<!--
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sudarshankr32&show_icons=true&locale=en&layout=compact" alt="sudarshankr32" /></p><br>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sudarshankr32&" alt="sudarshankr32" /></p>
--->
+
