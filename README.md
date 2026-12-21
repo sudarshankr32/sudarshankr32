@@ -1,5 +1,5 @@
 
-<img src="https://raw.githubusercontent.com/sudarshankr32/sudarshankr32/main/intro.gif" alt="Hi there! I'm Sudarshan Kumar" title="Hi there! I'm Sudarshan Kumar"/>
+<img src="https://raw.githubusercontent.com/sudarshankr32/sudarshankr32/main/intro.gif" width="100%" height="200" alt="Hi there! I'm Sudarshan Kumar" title="Hi there! I'm Sudarshan Kumar"/>
 
 ## Welcome to my GitHub profile! 👋
 
